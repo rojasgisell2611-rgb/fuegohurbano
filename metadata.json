@@ -1,0 +1,6 @@
+{
+  "name": "Fuego Urbano — Comida Rápida",
+  "description": "Tienda web profesional de comidas rápidas en español con catálogo interactivo en USD, carrito persistente, pedidos por WhatsApp, mapa de ubicación y panel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
